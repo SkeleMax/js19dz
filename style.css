@@ -1,0 +1,36 @@
+body {
+  font-family: sans-serif;
+  padding: 40px;
+  transition: background-color 0.3s ease; 
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+
+#validation-input {
+  border: 3px solid #bdbdbd;
+  padding: 10px;
+  font-size: 18px;
+  outline: none;
+}
+
+#validation-input.valid {
+  border-color: #4caf50; 
+}
+
+#validation-input.invalid {
+  border-color: #f44336; 
+}
+
+
+#name-input, #font-size-control {
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+#text {
+  display: inline-block;
+  margin-top: 15px;
+}
